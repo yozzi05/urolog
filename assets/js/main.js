@@ -242,7 +242,7 @@
     var frame = el('div', { class: 'video__frame' });
     var poster = el('button', { class: 'video__poster', type: 'button', 'aria-label': 'Смотреть видео: ' + v.title + (v.duration ? ', ' + v.duration : '') }, [
       el('span', {}, [
-        el('span', { class: 'video__kicker', text: 'Видео · клиника «Целитель»' }),
+        el('span', { class: 'video__kicker', text: 'Видео' }),
         el('span', { class: 'video__poster-title', text: v.title })
       ]),
       el('span', { class: 'video__play' }, [
@@ -351,8 +351,7 @@
 
   /* ---------- Заглушки вместо переходов на сторонние сайты ---------- */
   var STUBS = {
-    booking: { title: 'Онлайн-запись', text: 'В демо-версии онлайн-запись не подключена и переход на другие сайты отключён. Чтобы записаться, позвоните в колл-центр клиники «Целитель»: ' + D.clinic.phoneLabel + '.' },
-    route: { title: 'Маршрут до клиники', text: 'В демо-версии карта не подключена. Адрес приёма: ' + D.clinic.address + '.' },
+    route: { title: 'Маршрут', text: 'В демо-версии карта не подключена. Адрес приёма: ' + D.clinic.address + '.' },
     article: { title: 'Статья', text: 'В демо-версии статья не открывается. На рабочем сайте здесь будет страница статьи.' }
   };
   var stubDialog = $('#stub-info');
