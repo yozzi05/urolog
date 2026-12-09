@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Гусейнов Годжо Магомедович — уролог, андролог, уролог-хирург в Махачкале</title>
+  <meta name="description" content="Личная страница врача: уролог, андролог, уролог-хирург Гусейнов Годжо Магомедович. Приём в клинике «Целитель», Махачкала. Услуги, цены и запись.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#EEF7FF">
+  <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- ===== Шапка ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Гусейнов Годжо Магомедович — в начало страницы">
+        <span class="brand__name"><span>Гусейнов</span> <span>Годжо Магомедович</span></span>
+        <span class="brand__role">Уролог · Андролог · Уролог-хирург</span>
+      </a>
+
+      <nav class="nav" aria-label="Разделы страницы">
+        <a href="#about" data-nav>О враче</a>
+        <a href="#directions" data-nav>Направления</a>
+        <a href="#prices" data-nav>Услуги и цены</a>
+        <a href="#patients" data-nav>Пациентам</a>
+        <a href="#contacts" data-nav>Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__phone" data-bind-href="clinic.phoneHref" href="tel:+79285171515">
+          <span class="header__phone-num" data-bind="clinic.phoneLabel">8 (928) 517-15-15</span>
+          <span class="header__phone-note">колл-центр клиники «Целитель»</span>
+        </a>
+        <a class="btn btn--primary btn--sm header__cta" href="#contacts">Записаться</a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="container mobile-menu__nav" aria-label="Разделы страницы (мобильное меню)">
+        <a href="#about">О враче</a>
+        <a href="#directions">Направления</a>
+        <a href="#prices">Услуги и цены</a>
+        <a href="#patients">Пациентам</a>
+        <a href="#contacts">Контакты</a>
+        <div class="mobile-menu__contact">
+          <a class="mobile-menu__phone" data-bind-href="clinic.phoneHref" href="tel:+79285171515" data-bind="clinic.phoneLabel">8 (928) 517-15-15</a>
+          <span>Колл-центр клиники «Целитель»</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Первый экран ===== -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Уролог · Андролог · Уролог-хирург в&nbsp;Махачкале</p>
+          <h1 class="hero__title"><span>Гусейнов</span> <span>Годжо Магомедович</span></h1>
+          <p class="hero__lead">Консультации по вопросам урологического и мужского здоровья. Диагностика и обсуждение вариантов лечения.</p>
+
+          <ul class="facts" aria-label="Квалификация">
+            <li class="fact"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b data-bind="doctor.experienceYears">19</b> лет стажа</span></li>
+            <li class="fact"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.300l6-.7z"/></svg><span data-bind="doctor.category">Высшая категория</span></li>
+          </ul>
+
+          <div class="hero__price">
+            <div class="hero__price-main">
+              <span class="hero__price-label">Консультация</span>
+              <span class="hero__price-value" data-price="consultations.0.price">6&nbsp;000&nbsp;₽</span>
+            </div>
+            <p class="hero__price-note">Повторная в&nbsp;течение месяца&nbsp;— <span data-price="consultations.1.price">1&nbsp;000&nbsp;₽</span>. По данным клиники «Целитель».</p>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#contacts">Записаться на приём</a>
+            <a class="btn btn--soft btn--lg" href="#prices">Посмотреть услуги и цены</a>
+          </div>
+
+          <p class="hero__place">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.500a7 7 0 10-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+            Приём в клинике «Целитель», Махачкала.
+          </p>
+        </div>
+
+        <div class="hero__media">
+          <div class="portrait">
+            <img src="assets/img/portrait.webp" width="570" height="750" alt="Гусейнов Годжо Магомедович, врач-уролог" fetchpriority="high" decoding="async">
+          </div>
+          <div class="portrait__badge">
+            <span class="portrait__badge-title" data-bind="doctor.category">Высшая категория</span>
+            <span class="portrait__badge-text">Заведующий урологической службой клиники «Целитель»</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Направления ===== -->
+    <section class="section" id="directions">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow">Направления</p>
+            <h2>С какими вопросами можно обратиться</h2>
+          </div>
+          <p class="section__intro">Направления составлены по профессиональным интересам врача. Это навигация по услугам, а&nbsp;не&nbsp;способ определить диагноз&nbsp;— его устанавливает врач на&nbsp;приёме.</p>
+        </div>
+        <ul class="directions" id="directions-list"></ul>
+      </div>
+    </section>
+
+    <!-- ===== О враче ===== -->
+    <section class="section section--tint" id="about">
+      <div class="container about">
+        <div class="about__text">
+          <p class="eyebrow">О враче</p>
+          <h2>Познакомьтесь с&nbsp;Годжо Магомедовичем</h2>
+          <p class="about__lead">Уролог, андролог и уролог-хирург высшей квалификационной категории. Медицинский стаж&nbsp;— <span data-bind="doctor.experienceYears">19</span>&nbsp;лет. С&nbsp;2009&nbsp;года заведует урологической службой клиники «Целитель» в&nbsp;Махачкале.</p>
+          <p>Занимается диагностикой и лечением заболеваний почек, мочевого пузыря и предстательной железы, вопросами мужского здоровья. Принимает взрослых и детей.</p>
+
+          <dl class="about__facts">
+            <div><dt>Стаж</dt><dd><span data-bind="doctor.experienceYears">19</span> лет</dd></div>
+            <div><dt>Категория</dt><dd>Высшая</dd></div>
+            <div><dt>Пациенты</dt><dd>Взрослые и&nbsp;дети</dd></div>
+          </dl>
+        </div>
+
+        <div class="about__timeline">
+          <h3 class="about__subtitle">Образование и работа</h3>
+          <ol class="timeline" id="timeline"></ol>
+          <div class="about__more" id="about-more" hidden>
+            <ol class="timeline timeline--cont" id="timeline-more"></ol>
+            <ul class="ticks" id="about-more-list"></ul>
+          </div>
+          <button class="btn btn--outline btn--toggle" type="button" id="about-toggle" aria-expanded="false" aria-controls="about-more">
+            <span>Образование и опыт</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <p class="source-note">Сведения&nbsp;— из&nbsp;карточки врача на сайте клиники «Целитель».</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Услуги и цены ===== -->
+    <section class="section" id="prices">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Услуги и цены</p>
+          <h2>Услуги и стоимость</h2>
+        </div>
+
+        <div class="consults" id="consults"></div>
+
+        <div class="price-tools">
+          <label class="search">
+            <span class="visually-hidden">Поиск услуги по названию</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.500-3.500"/></svg>
+            <input type="search" id="price-search" placeholder="Поиск по названию услуги" autocomplete="off">
+          </label>
+          <div class="chips" id="price-filters" role="group" aria-label="Категории услуг"></div>
+        </div>
+
+        <p class="price-status" id="price-status" aria-live="polite"></p>
+        <div class="price-list" id="price-list"></div>
+
+        <div class="price-empty" id="price-empty" hidden>
+          <p class="price-empty__title">Ничего не найдено</p>
+          <p>Попробуйте изменить запрос или выбрать другую категорию. Полный перечень услуг можно уточнить в&nbsp;клинике.</p>
+          <button class="btn btn--outline" type="button" id="price-reset">Сбросить поиск и фильтр</button>
+        </div>
+
+        <div class="price-more">
+          <button class="btn btn--soft btn--toggle" type="button" id="price-toggle" aria-expanded="false" aria-controls="price-list">
+            <span>Показать все услуги</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="price-note">
+          <p>Стоимость указана по данным клиники «Целитель». Информация не является публичной офертой. Актуальную стоимость и состав услуги уточняйте при записи.</p>
+          <p>Указана стоимость отдельной услуги, а&nbsp;не&nbsp;полная стоимость лечения. Необходимость операции и её вид определяет врач на&nbsp;приёме.</p>
+          <p class="price-note__meta">Дата проверки: <span data-bind="meta.checkedAtLabel">8 декабря 2026 г.</span> Источник: карточка врача на сайте клиники «Целитель».</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Как записаться ===== -->
+    <section class="section section--dark" id="patients">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow">Пациентам</p>
+            <h2>Как записаться на консультацию</h2>
+          </div>
+          <p class="section__intro">Приём ведётся по предварительной записи через клинику «Целитель».</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <h3>Выберите удобный способ связи</h3>
+            <p>Позвоните в&nbsp;колл-центр клиники или воспользуйтесь формой записи на&nbsp;её&nbsp;сайте.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <h3>Согласуйте время приёма с&nbsp;администратором</h3>
+            <p>Администратор подскажет доступное время и ответит на организационные вопросы.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <h3>Приходите на консультацию к&nbsp;врачу</h3>
+            <p>Приём проходит в&nbsp;клинике «Целитель»: Махачкала, ул.&nbsp;Ляхова, 22,&nbsp;24.</p>
+          </li>
+        </ol>
+        <div class="steps__actions">
+          <a class="btn btn--white btn--lg" data-bind-href="clinic.phoneHref" href="tel:+79285171515">Позвонить: <span data-bind="clinic.phoneLabel">8 (928) 517-15-15</span></a>
+          <button class="btn btn--ghost-light btn--lg" type="button" data-stub="booking">Онлайн-запись</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Материалы ===== -->
+    <section class="section" id="materials">
+      <div class="container">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="eyebrow">Материалы врача</p>
+            <h2>Доктор объясняет</h2>
+          </div>
+          <p class="section__intro">Видео и темы статей со&nbsp;страницы врача на&nbsp;сайте клиники «Целитель». Статьи в&nbsp;демо-версии представлены заглушками. Материалы носят ознакомительный характер и не&nbsp;заменяют консультацию.</p>
+        </div>
+        <div class="videos" id="videos"></div>
+        <ul class="articles" id="articles"></ul>
+      </div>
+    </section>
+
+    <!-- ===== Вопросы ===== -->
+    <section class="section section--tint" id="faq">
+      <div class="container faq">
+        <div class="faq__head">
+          <p class="eyebrow">Перед приёмом</p>
+          <h2>Вопросы перед приёмом</h2>
+          <p class="section__intro">Организационные вопросы о&nbsp;записи и&nbsp;приёме. Если ответа нет&nbsp;— уточните у&nbsp;администратора клиники.</p>
+          <a class="btn btn--outline" data-bind-href="clinic.phoneHref" href="tel:+79285171515">Позвонить в&nbsp;колл-центр</a>
+        </div>
+        <div class="faq__list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- ===== Контакты и запись ===== -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Контакты</p>
+          <h2>Контакты и запись</h2>
+        </div>
+        <div class="contacts">
+          <div class="contact-card">
+            <h3 data-bind="clinic.name">Клиника «Целитель»</h3>
+            <dl class="contact-card__list">
+              <div>
+                <dt>Адрес приёма</dt>
+                <dd data-bind="clinic.address">г. Махачкала, ул. Ляхова, 22, 24</dd>
+              </div>
+              <div>
+                <dt>Телефон колл-центра клиники</dt>
+                <dd><a class="contact-card__phone" data-bind-href="clinic.phoneHref" href="tel:+79285171515" data-bind="clinic.phoneLabel">8 (928) 517-15-15</a></dd>
+                <dd class="contact-card__sub">Колл-центр: <span data-bind="clinic.callCenterHours">ежедневно с 8:00 до 20:00</span>. Время приёма врача уточняйте при записи.</dd>
+              </div>
+            </dl>
+            <div class="contact-card__actions">
+              <a class="btn btn--primary" data-bind-href="clinic.phoneHref" href="tel:+79285171515">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+                Позвонить
+              </a>
+              <button class="btn btn--outline" type="button" data-stub="route">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.500a7 7 0 10-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+                Построить маршрут
+              </button>
+            </div>
+            <button class="link-btn contact-card__link" type="button" data-stub="booking">Онлайн-запись</button>
+          </div>
+
+          <div class="form-card">
+            <form class="form" id="lead-form" novalidate>
+              <div class="form__head">
+                <h3>Заявка на запись</h3>
+                <span class="tag-demo">Демо-форма</span>
+              </div>
+              <p class="form__hint">Достаточно имени и телефона. Описание заболевания и медицинские документы не&nbsp;нужны.</p>
+
+              <div class="field">
+                <label for="f-name">Имя <span class="field__opt">необязательно</span></label>
+                <input id="f-name" name="name" type="text" autocomplete="given-name" maxlength="60">
+              </div>
+
+              <div class="field">
+                <label for="f-phone">Телефон <span class="field__req" aria-hidden="true">*</span></label>
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="f-phone-err">
+                <p class="field__error" id="f-phone-err" hidden>Укажите номер телефона полностью: 10 цифр после +7.</p>
+              </div>
+
+              <div class="field field--check">
+                <input id="f-consent" name="consent" type="checkbox" required aria-describedby="f-consent-err">
+                <label for="f-consent">Согласен на обработку имени и телефона для записи на приём.</label>
+                <button class="link-btn" type="button" id="demo-info-open">Как это работает в&nbsp;демо</button>
+                <p class="field__error" id="f-consent-err" hidden>Отметьте согласие, чтобы продолжить.</p>
+              </div>
+
+              <button class="btn btn--primary btn--lg btn--block" type="submit">Оставить заявку</button>
+            </form>
+
+            <div class="form-result" id="form-result" hidden tabindex="-1" role="status">
+              <span class="tag-demo">Демо-форма</span>
+              <h3>Поля заполнены верно</h3>
+              <p>Это демонстрационная форма. Для записи позвоните в&nbsp;клинику или воспользуйтесь её формой записи.</p>
+              <p class="form-result__sub">Данные никуда не&nbsp;переданы и не&nbsp;сохранены.</p>
+              <div class="form-result__actions">
+                <a class="btn btn--primary" data-bind-href="clinic.phoneHref" href="tel:+79285171515">Позвонить: <span data-bind="clinic.phoneLabel">8 (928) 517-15-15</span></a>
+                <button class="btn btn--outline" type="button" data-stub="booking">Онлайн-запись</button>
+              </div>
+              <button class="link-btn" type="button" id="form-again">Вернуться к&nbsp;форме</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Подвал ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="footer__name">Гусейнов Годжо Магомедович</p>
+        <p class="footer__role">Уролог · Андролог · Уролог-хирург, Махачкала</p>
+      </div>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#about">О враче</a>
+        <a href="#directions">Направления</a>
+        <a href="#prices">Услуги и цены</a>
+        <a href="#patients">Пациентам</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__contacts">
+        <p data-bind="clinic.name">Клиника «Целитель»</p>
+        <p data-bind="clinic.address">г. Махачкала, ул. Ляхова, 22, 24</p>
+        <p><a data-bind-href="clinic.phoneHref" href="tel:+79285171515" data-bind="clinic.phoneLabel">8 (928) 517-15-15</a> <span class="footer__muted">— колл-центр клиники</span></p>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer__warning">Имеются противопоказания. Необходима консультация специалиста.</p>
+      <div class="footer__bottom">
+        <p>Демонстрационный проект личного сайта врача.</p>
+        <p>Источник сведений: карточка врача на сайте клиники «Целитель», проверено <span data-bind="meta.checkedAtLabel">8 декабря 2026 г.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Нижняя панель (телефон) ===== -->
+  <div class="bottom-bar" id="bottom-bar">
+    <a class="btn btn--outline" data-bind-href="clinic.phoneHref" href="tel:+79285171515">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+      Позвонить
+    </a>
+    <a class="btn btn--primary" href="#contacts">Записаться</a>
+  </div>
+
+  <!-- ===== Информационное окно о демо-форме ===== -->
+  <dialog class="dialog" id="demo-info" aria-labelledby="demo-info-title">
+    <span class="tag-demo">Демонстрационный проект</span>
+    <h3 id="demo-info-title">Форма не передаёт данные</h3>
+    <p>Это демонстрационный макет сайта. Форма проверяет заполнение полей, но ничего не&nbsp;отправляет и не&nbsp;сохраняет: серверная часть не&nbsp;подключена.</p>
+    <p>Перед запуском сайта здесь появятся ссылки на политику обработки персональных данных и текст согласия, подготовленные вместе с&nbsp;клиникой.</p>
+    <p>Чтобы записаться сейчас, позвоните в&nbsp;колл-центр клиники «Целитель» или воспользуйтесь формой записи на&nbsp;её&nbsp;сайте.</p>
+    <form method="dialog"><button class="btn btn--primary" type="submit">Понятно</button></form>
+  </dialog>
+
+  <!-- ===== Окно-заглушка для отключённых в демо переходов ===== -->
+  <dialog class="dialog" id="stub-info" aria-labelledby="stub-info-title">
+    <span class="tag-demo">Заглушка демо-версии</span>
+    <h3 id="stub-info-title"></h3>
+    <p id="stub-info-text"></p>
+    <form method="dialog"><button class="btn btn--primary" type="submit">Понятно</button></form>
+  </dialog>
+
+  <noscript><p class="noscript">Для отображения прайса и материалов включите JavaScript. Запись: колл-центр клиники «Целитель», 8 (928) 517-15-15.</p></noscript>
+
+  <script src="data/doctor-data.js?v=3"></script>
+  <script src="assets/js/main.js?v=3"></script>
+</body>
+</html>
